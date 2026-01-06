@@ -1,0 +1,42 @@
+* {
+    box-sizing: border-box;
+}
+
+.container {
+    display: flex;
+}
+
+.col-1 {
+    width: 60%;
+    border: 1px solid;
+    padding: 2px;
+
+}
+
+.col-2 {
+    width: 60%;
+    border: 1px solid;
+    padding: 2px;
+
+}
+
+.scroll {
+    display: flex;
+
+    overflow-x: auto;
+    gap: 10px;
+    padding-bottom: 10px;
+    /* height: 300px; */
+}
+
+.item {
+    flex: 0 0 auto;
+    width: 150px;
+    height: 100px;
+    background-color: aqua;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin: 10px;
+    border-radius: 20%;
+}
